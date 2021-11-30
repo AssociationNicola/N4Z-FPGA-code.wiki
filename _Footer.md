@@ -1,1 +1,1 @@
-[Architecture](https://github.com/AssociationNicola/N4Z-FPGA-code/wiki/FPGA_Structure)
+[Architecture](https://github.com/AssociationNicola/N4Z-FPGA-code/blob/main/N4Z%20Architecture.pdf)
