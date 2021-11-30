@@ -1,0 +1,1 @@
+[Architecture](https://github.com/AssociationNicola/N4Z-FPGA-code/wiki/FPGA_Structure)
